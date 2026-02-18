@@ -1,0 +1,32 @@
+# Number Guessing Game
+# No functions used – only basic Python constructs
+
+import random
+
+# Define the range
+lower_limit = 1
+upper_limit = 100
+
+# Generate random number
+secret_number = random.randint(lower_limit, upper_limit)
+
+print("Welcome to the Number Guessing Game!")
+print("I have selected a number between", lower_limit, "and", upper_limit)
+print("Try to guess it!")
+
+# Initialize variable
+guess = 0
+
+# Loop continues until correct guess
+while guess != secret_number:
+    guess = int(input("Enter your guess: "))
+
+    if guess > secret_number:
+        print("Too High")
+    elif guess < secret_number:
+        print("Too Low")
+    else:
+        print("Congratulations! You guessed the correct number.")
+        print("The secret number was:", secret_number)
+
+print("Game Over.")
